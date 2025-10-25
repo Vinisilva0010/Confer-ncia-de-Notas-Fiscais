@@ -1,0 +1,5 @@
+{
+  "name": "Zanvexis Conferência de Notas Fiscais",
+  "description": "An efficient web application that allows users to input invoice (nota fiscal) data, item details, values, and taxes, and then visually compare these with expected spreadsheet values for rapid auditing and error detection. All data processing is done locally in the browser.",
+  "requestFramePermissions": []
+}
